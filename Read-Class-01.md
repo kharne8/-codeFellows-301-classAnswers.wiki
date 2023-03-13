@@ -1,5 +1,5 @@
 [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
-****
+---
 1. What does “OSI” stand for?
 - OSI stands for **Open Systems Interconnection**.
 
@@ -29,7 +29,7 @@
   transmitted reliably between devices on the same network segment. 
 
 [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
-****
+---
 1. What is Wireshark?
 - Wireshark is a network protocol analyzer tool that captures and displays network traffic data in real time. 
   It provides detailed information about the communication between network devices, such as source and 
