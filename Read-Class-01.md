@@ -7,16 +7,16 @@
 - The 7 layers are: 
 
 > 1. Physical Layer -Layer 1: responsible for transmitting raw data bits over a communication channel.
-2. Data Link Layer "DLL" - Layer 2: responsible for organizing data into frames and providing error detection 
-   and correction.
-3. Network Layer - Layer 3: responsible for addressing and routing data packets between devices on different 
-   networks.
-4. Transport Layer - Layer 4: responsible for providing end-to-end data transfer services between devices, 
-   including flow control and error recovery
-5. Session Layer - Layer 5: responsible for managing the connections between applications on different 
-   devices.
-6. Presentation Layer - Layer 6: responsible for data representation, encryption, and compression.
-7. Application Layer - Layer 7: responsible for providing access to network services for user applications.
+> 2. Data Link Layer "DLL" - Layer 2: responsible for organizing data into frames and providing error 
+     detection and correction.
+> 3. Network Layer - Layer 3: responsible for addressing and routing data packets between devices on 
+     different networks.
+> 4. Transport Layer - Layer 4: responsible for providing end-to-end data transfer services between devices, 
+     including flow control and error recovery
+> 5. Session Layer - Layer 5: responsible for managing the connections between applications on different 
+     devices.
+> 6. Presentation Layer - Layer 6: responsible for data representation, encryption, and compression.
+> 7. Application Layer - Layer 7: responsible for providing access to network services for user applications.
 
 3. Which layers are the “hardware layers”? What does that mean?
 - Network, Data Link, and Physical Layer are the hardware layers. The hardware layers is concerned with how 
