@@ -6,8 +6,8 @@
 2. List the 7 layers of the OSI model and what each one is responsible for.
 - The 7 layers are: 
 
-> 1. Physical Layer -Layer 1: responsible for transmitting raw data bits over a communication channel.
-> 2. Data Link Layer "DLL" - Layer 2: responsible for organizing data into frames and providing error 
+> 1. *Physical Layer* -Layer 1: responsible for transmitting raw data bits over a communication channel.
+> 2. **Data Link Layer** "DLL" - Layer 2: responsible for organizing data into frames and providing error 
      detection and correction.
 > 3. Network Layer - Layer 3: responsible for addressing and routing data packets between devices on 
      different networks.
