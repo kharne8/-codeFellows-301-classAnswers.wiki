@@ -2,7 +2,7 @@
 ***
 
 1. What does “OSI” stand for?
-- OSI stands for **Open Systems Interconnection**
+- OSI stands for **Open Systems Interconnection**.
 
 2. List the 7 layers of the OSI model and what each one is responsible for.
 - The 7 layers are: 
