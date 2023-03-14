@@ -17,12 +17,13 @@
 ## [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
 ***
 List and describe the ports used for the following:
-Protocol	Port	Description
-Telnet	23	Protocol for remote terminal access and management of network devices.
-SSH	22	Protocol for secure remote access to network devices.
-DNS	53	Protocol for translating human-readable domain names into IP addresses that computers can understand.
-SMTP	25	Protocol for sending and receiving email messages.
-HTTP	80	Protocol for transmitting and receiving web pages and other data on the web.
-HTTPS	443	Secure version of HTTP that uses encryption to protect the confidentiality and integrity of data transmitted over the internet.
-RDP	3389	Protocol for remote access to a desktop or computer system.
-Ping	N/A	Utility used to test network connectivity between devices using ICMP echo request and reply packets.
+| Protocol | Port | Description |
+| --- | --- | --- |
+| Telnet | 23 | Protocol for remote terminal access and management of network devices. |
+| SSH | 22 | Protocol for secure remote access to network devices. |
+| DNS | 53 | Protocol for translating human-readable domain names into IP addresses that computers can understand. |
+| SMTP | 25 | Protocol for sending and receiving email messages. |
+| HTTP | 80 | Protocol for transmitting and receiving web pages and other data on the web. |
+| HTTPS | 443 | Secure version of HTTP that uses encryption to protect the confidentiality and integrity of data transmitted over the internet. |
+| RDP | 3389 | Protocol for remote access to a desktop or computer system. |
+| Ping | N/A | Utility used to test network connectivity between devices using ICMP echo request and reply packets. |
