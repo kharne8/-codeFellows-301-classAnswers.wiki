@@ -1,1 +1,1 @@
-# [What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
+[What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
