@@ -12,9 +12,9 @@
 4. What is the difference between TCP and UDP?
 -
 
-##[Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
+## [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
 ***
-### List and describe the ports used for the following:
+- List and describe the ports used for the following:
 1. Telnet
 2. SSH
 3. DNS
