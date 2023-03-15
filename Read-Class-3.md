@@ -1,5 +1,5 @@
-## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
-***
+[CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
+---
 1. What is CIDR notation? a CIDR block?
 2. How many octets are found in an IPv4 address?
 3. Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
