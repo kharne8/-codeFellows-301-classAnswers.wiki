@@ -6,8 +6,8 @@
 4. What does the final digit after the “/” represent in an IPv4 address?
 5. How many IP addresses are in the CIDR block 10.0.0.0/24?
 
-## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
-***
+[What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+---
 
 1. In your own words, describe network segmentation.
 2. Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
