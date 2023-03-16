@@ -15,6 +15,6 @@
 
 >> Remote Access VPN: Allows individual users to connect to a private network securely over the internet.
 
-> Site-to-Site VPN: Connects two or more networks securely over the internet, typically used by businesses with multiple locations.
+>> Site-to-Site VPN: Connects two or more networks securely over the internet, typically used by businesses with multiple locations.
 
-> Client-to-Site VPN: Similar to remote access VPN, but instead of connecting to a private network, users connect to a specific application or service within the network.
+>> Client-to-Site VPN: Similar to remote access VPN, but instead of connecting to a private network, users connect to a specific application or service within the network.
