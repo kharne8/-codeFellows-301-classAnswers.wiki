@@ -13,7 +13,7 @@
 4. Explain the difference between the three types of VPNs.
 - There are three main types of VPNs:
 
-> Remote Access VPN: Allows individual users to connect to a private network securely over the internet.
+>> Remote Access VPN: Allows individual users to connect to a private network securely over the internet.
 
 > Site-to-Site VPN: Connects two or more networks securely over the internet, typically used by businesses with multiple locations.
 
