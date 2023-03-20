@@ -2,7 +2,7 @@
 ---
 
 1. What is the main purpose for implementing NAT on a network?
-- 
+- The main purpose of implementing Network Address Translation (NAT) is to enable multiple devices on a local network to share a single public IP address for communication with devices outside the local network while conserving public IP address space and providing an additional layer of security.
 
 2. At what layer of the OSI model does NAT happen?
 - 
