@@ -12,4 +12,4 @@
 - Objects within a domain can be grouped using organizational units (OU), which are containers for grouping objects based on administrative, geographic, or other criteria.
 
 4. Explain the benefits of Active Directory, as you would to a family member.
-- 
+- Active Directory is like a big helper that helps people who use computers in a company or organization. It keeps important information about these people, like their names, usernames, passwords, and what computers they can use. This makes it easy for people to log in to their computers and access the things they need to do their jobs. Active Directory also helps keep everything organized and secure, so that only the right people can access the right information.
